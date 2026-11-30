@@ -1,0 +1,108 @@
+{
+  "edition": "v39",
+  "exports": [
+    {
+      "filename": "SAMD9L_v38_aisladas_completas.zip",
+      "bytes": 102116655,
+      "sha256": "16877f8496d89cc5008e0cea0a0f8eefc0432e00d82b1101ff0cf937e8e72297",
+      "parts": [
+        {
+          "file": "AG_isolated_01-of-05.zip",
+          "bytes": 22000116,
+          "sha256": "b4a7307eda8ee02910919b1ecea8fbf71d0713f7606257ea8553e20d20d01855"
+        },
+        {
+          "file": "AG_isolated_02-of-05.zip",
+          "bytes": 22000116,
+          "sha256": "8eff780e03e29ed363c155094a3115ed0be3f336ee9db08b4018a2b5e1c1fd6b"
+        },
+        {
+          "file": "AG_isolated_03-of-05.zip",
+          "bytes": 22000116,
+          "sha256": "c6c9de76ecffba9e0bd7c50000b3685fd2144ba17d0691f8ea3ee735f28e6f3f"
+        },
+        {
+          "file": "AG_isolated_04-of-05.zip",
+          "bytes": 22000116,
+          "sha256": "0367bb5dc1aa41641ce64e3cf5dbc1e5d5f3b31fd27760d418edb00b8b806d05"
+        },
+        {
+          "file": "AG_isolated_05-of-05.zip",
+          "bytes": 14116771,
+          "sha256": "16eb331496b1e965950526e42d65fe0f6cd179bcf316ac7d33b09ac877dd9e1f"
+        }
+      ]
+    },
+    {
+      "filename": "SAMD9L_full_Gene_centric.zip",
+      "bytes": 77595678,
+      "sha256": "175d2128a4d3df5049b3b121c4061086dac7b4cebf3466df0ca3dc6634d16ab2",
+      "parts": [
+        {
+          "file": "AG_gene_centered_01-of-04.zip",
+          "bytes": 22000116,
+          "sha256": "7e303c7f8081fc8f69787e14dc20a1fb1af2abdc44db2414ac6e5f113945f0d8"
+        },
+        {
+          "file": "AG_gene_centered_02-of-04.zip",
+          "bytes": 22000116,
+          "sha256": "169eb3032055e186c4c6bf62122b9295c452b93fd3411cc4f11053e7120392eb"
+        },
+        {
+          "file": "AG_gene_centered_03-of-04.zip",
+          "bytes": 22000116,
+          "sha256": "a6a6bf30f3865507dc0d7d562e52057af601581e35b42f6107afeb963df818a2"
+        },
+        {
+          "file": "AG_gene_centered_04-of-04.zip",
+          "bytes": 11595794,
+          "sha256": "e830bc4fdf5a38e8311ee2c6b0d400fb4e05f1e2bd127be3bfcb48717677915c"
+        }
+      ]
+    },
+    {
+      "filename": "SAMD9L_full_RNA_matched.zip",
+      "bytes": 37941005,
+      "sha256": "0c51eef639c2be7b221c7a207be5122eed3e59dc75a661b87ab0ec7873a0b636",
+      "parts": [
+        {
+          "file": "AG_matched_rna_01-of-02.zip",
+          "bytes": 22000116,
+          "sha256": "38346c7158b2100488d70a8adb7054cbf08152caf5709108084f6b662ae7bc82"
+        },
+        {
+          "file": "AG_matched_rna_02-of-02.zip",
+          "bytes": 15941121,
+          "sha256": "b2fb674f88d9a330eb32ac17133ee673e26f68a503ea29cda84eb476f834205c"
+        }
+      ]
+    },
+    {
+      "filename": "SAMD9L_full_DNase_ChIP.zip",
+      "bytes": 85099696,
+      "sha256": "0c64ec2bda52fea8e25f29535f173716305478a0ce8ec948ffe17dfadaf42ded",
+      "parts": [
+        {
+          "file": "AG_paired_chromatin_01-of-04.zip",
+          "bytes": 22000116,
+          "sha256": "65c676212443f9f2e78698daa59fc0092e5dbca2094693dacdcbda746aa0e2be"
+        },
+        {
+          "file": "AG_paired_chromatin_02-of-04.zip",
+          "bytes": 22000116,
+          "sha256": "e741c95f173e1e94bbbb6096b3dcbdd067185375dd052bf7b0ab292c58131f8a"
+        },
+        {
+          "file": "AG_paired_chromatin_03-of-04.zip",
+          "bytes": 22000116,
+          "sha256": "2e1d2e6e4331547ccafdcd25449712ff071e92a88a6cdc275ad6fffc44d356a5"
+        },
+        {
+          "file": "AG_paired_chromatin_04-of-04.zip",
+          "bytes": 19099812,
+          "sha256": "43161ba437ce2f237030e905aa1865c43fce2dba3d48dd77274c280648cea8a8"
+        }
+      ]
+    }
+  ]
+}
